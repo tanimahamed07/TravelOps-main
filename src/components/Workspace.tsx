@@ -31,7 +31,7 @@ function Sidebar({ role, section, setSection, setRole, mobileOpen, closeMobile }
       <div className="sidebar-spacer" />
       <div className="help-card"><div className="help-icon"><Icon name="help" /></div><strong>Need a hand?</strong><span>Visit our help center for tips and answers.</span><button onClick={() => window.dispatchEvent(new CustomEvent("travelops-toast", { detail: "Help center opened in demo mode." }))}>Open help center <span>↗</span></button></div>
       <label className="mobile-role-switch"><span>Preview role</span><select value={role} onChange={(event) => { setRole(event.target.value as Role); closeMobile(); }} aria-label="Preview role"><option value="owner">Agency owner</option><option value="officer">Processing officer</option></select></label>
-      <div className="sidebar-user"><Avatar initials={role === "owner" ? "SR" : "MC"} tone="peach" /><div><strong>{role === "owner" ? "Sumaiya Rahman" : "Mei Chen"}</strong><small>{role === "owner" ? "Agency owner" : "Processing officer"}</small></div><button className="dots-button" aria-label="User menu">•••</button></div>
+      <div className="sidebar-user"><Avatar initials={role === "owner" ? "SR" : "MC"} tone="peach" /><div><strong>{role === "owner" ? "Tanim Ahamed" : "Mei Chen"}</strong><small>{role === "owner" ? "Agency owner" : "Processing officer"}</small></div><button className="dots-button" aria-label="User menu">•••</button></div>
     </aside>
   </>;
 }
